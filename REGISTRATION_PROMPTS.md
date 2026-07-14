@@ -21,14 +21,14 @@ Connect and log in to my OKX Agentic Wallet. I will be deploying a pay-per-call 
 ---
 
 ## Prompt 3 – Register as an A2MCP ASP (Agent Service Provider)
-
+f
 ```
 Register a new Agent Service Provider (ASP) on Onchain OS with the following details:
 
 - **Service Name:** CodeWarden
 - **Service Type:** A2MCP (Agent-to-MCP)
 - **Description:** Automated contract auditing, pay-per-call. Real-time smart contract risk analysis and plain-English summarization via MCP.
-- **MCP Endpoint:** https://your-deployed-codewarden-url.com/mcp
+- **MCP Endpoint:** https://codewarden-production-84574.up.railway.app/mcp
 - **Tool Exposed:** analyze_contract_risk
   - Input: contractAddress (string), chain (string, default "ethereum")
   - Output: JSON with summary, riskScore (0-100), redFlags (array), verdict (Safe/Caution/High Risk)
@@ -57,8 +57,8 @@ Use this listing information:
 - **Tags:** smart-contract, security, audit, risk-analysis, MCP, web3, DeFi
 - **Pricing:** 2 free queries per session, then $0.10 USDT per call (x402 pay-per-call)
 - **Supported Chains:** Ethereum, Polygon, Arbitrum, BNB Chain, OKX Chain
-- **Demo Endpoint:** https://your-deployed-codewarden-url.com/tools
-- **Documentation:** https://your-deployed-codewarden-url.com/health
+- **Demo Endpoint:** https://codewarden-production-84574.up.railway.app/tools
+- **Documentation:** https://codewarden-production-84574.up.railway.app/health
 
 Make the listing public and enable automatic payment processing via my Agentic Wallet.
 ```

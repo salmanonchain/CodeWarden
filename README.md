@@ -59,15 +59,19 @@ npm start
 
 ---
 
-## Endpoints
+## Live endpoint
 
-| Method | Path | Description |
-|--------|------|-------------|
-| `POST` | `/mcp` | MCP protocol endpoint for agent clients |
-| `POST` | `/tools/call` | REST shortcut, same tool same result |
-| `GET` | `/tools` | Tool manifest for agent discovery |
-| `GET` | `/health` | Health check |
-| `GET` | `/status` | Live usage and session stats |
+```
+https://codewarden-production-84574.up.railway.app
+```
+
+| Path | Description |
+|------|-------------|
+| `/mcp` | MCP protocol endpoint |
+| `/tools/call` | REST shortcut |
+| `/tools` | Tool manifest |
+| `/health` | Health check |
+| `/status` | Usage stats |
 
 ---
 
